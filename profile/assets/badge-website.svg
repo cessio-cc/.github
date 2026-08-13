@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="22" role="img" aria-label="Website: cessio.cc">
+  <title>Website: cessio.cc</title>
+  <clipPath id="r"><rect width="121" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="58" height="22" fill="#100F0C"/>
+    <rect x="58" width="63" height="22" fill="#E2A951"/>
+  </g>
+  <text x="29" y="15" fill="#EFEBE1" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="40" lengthAdjust="spacingAndGlyphs">Website</text>
+  <text x="89.5" y="15" fill="#100F0C" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="45" lengthAdjust="spacingAndGlyphs">cessio.cc</text>
+</svg>

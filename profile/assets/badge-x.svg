@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="22" role="img" aria-label="X: @cessio_cc">
+  <title>X: @cessio_cc</title>
+  <clipPath id="r"><rect width="101" height="22" rx="4"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="24" height="22" fill="#100F0C"/>
+    <rect x="24" width="77" height="22" fill="#E2A951"/>
+  </g>
+  <text x="12" y="15" fill="#EFEBE1" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="6" lengthAdjust="spacingAndGlyphs">X</text>
+  <text x="62.5" y="15" fill="#100F0C" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="59" lengthAdjust="spacingAndGlyphs">@cessio_cc</text>
+</svg>
