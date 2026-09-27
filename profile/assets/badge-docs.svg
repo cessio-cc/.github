@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="201" height="22" role="img" aria-label="Maker docs: docs.devnet.cessio.cc">
-  <title>Maker docs: docs.devnet.cessio.cc</title>
-  <clipPath id="r"><rect width="201" height="22" rx="4"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="22" role="img" aria-label="Maker docs: docs.cessio.cc">
+  <title>Maker docs: docs.cessio.cc</title>
+  <clipPath id="r"><rect width="164" height="22" rx="4"/></clipPath>
   <g clip-path="url(#r)">
     <rect width="75" height="22" fill="#100F0C"/>
-    <rect x="75" width="126" height="22" fill="#E2A951"/>
+    <rect x="75" width="89" height="22" fill="#E2A951"/>
   </g>
   <text x="37.5" y="15" fill="#EFEBE1" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="57" lengthAdjust="spacingAndGlyphs">Maker docs</text>
-  <text x="138" y="15" fill="#100F0C" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="108" lengthAdjust="spacingAndGlyphs">docs.devnet.cessio.cc</text>
+  <text x="119.5" y="15" fill="#100F0C" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="71" lengthAdjust="spacingAndGlyphs">docs.cessio.cc</text>
 </svg>

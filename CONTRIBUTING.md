@@ -31,8 +31,8 @@ straight to a pull request.
 ## Building on the Maker API
 
 You do not need to contribute code to trade on Cessio. Makers onboard themselves over
-the public Maker API — start at [docs.devnet.cessio.cc](https://docs.devnet.cessio.cc),
-and fork [cessio-demo-maker-bot](https://github.com/cessio-cc/cessio-demo-maker-bot) for
+the public Maker API — start at [docs.cessio.cc](https://docs.cessio.cc) (try it first
+on the [DevNet sandbox](https://docs.devnet.cessio.cc)), and fork [cessio-demo-maker-bot](https://github.com/cessio-cc/cessio-demo-maker-bot) for
 a working reference.
 
 ## Questions

@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="159" height="22" role="img" aria-label="Live app: devnet.cessio.cc">
-  <title>Live app: devnet.cessio.cc</title>
-  <clipPath id="r"><rect width="159" height="22" rx="4"/></clipPath>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="22" role="img" aria-label="Live app: app.cessio.cc">
+  <title>Live app: app.cessio.cc</title>
+  <clipPath id="r"><rect width="144" height="22" rx="4"/></clipPath>
   <g clip-path="url(#r)">
     <rect width="60" height="22" fill="#100F0C"/>
-    <rect x="60" width="99" height="22" fill="#E2A951"/>
+    <rect x="60" width="84" height="22" fill="#E2A951"/>
   </g>
   <text x="30" y="15" fill="#EFEBE1" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="42" lengthAdjust="spacingAndGlyphs">Live app</text>
-  <text x="109.5" y="15" fill="#100F0C" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="81" lengthAdjust="spacingAndGlyphs">devnet.cessio.cc</text>
+  <text x="102" y="15" fill="#100F0C" font-family="Helvetica Neue,Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" textLength="66" lengthAdjust="spacingAndGlyphs">app.cessio.cc</text>
 </svg>

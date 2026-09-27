@@ -18,14 +18,20 @@ fix. We will credit you in the fix announcement unless you prefer otherwise.
 
 ## Scope
 
-This policy covers every repository in this organization and the live deployment at
-`devnet.cessio.cc`, `docs.devnet.cessio.cc` and `cessio.cc`.
+This policy covers every repository in this organization and both live deployments:
 
-Out of scope: the Canton Network protocol and DevNet infrastructure we do not operate,
-denial-of-service testing against the live deployment, and findings that require a
-compromised device or browser extension.
+- MainNet: `cessio.cc`, `app.cessio.cc`, `api.cessio.cc`, `docs.cessio.cc`
+- DevNet sandbox: `devnet.cessio.cc`, `app.devnet.cessio.cc`, `api.devnet.cessio.cc`,
+  `docs.devnet.cessio.cc`
+
+Prefer the DevNet sandbox for any testing that sends transactions.
+
+Out of scope: the Canton Network protocol and network infrastructure we do not operate
+(validators, registries and wallets run by others), denial-of-service testing against
+the live deployments, and findings that require a compromised device or browser
+extension.
 
 ## Status
 
-Cessio is running on Canton **DevNet**. Assets are real, but the deployment is
-pre-production and has not been externally audited. Treat it accordingly.
+Cessio is live on Canton **MainNet** and moves real assets. It has not been externally
+audited. Treat it accordingly.
